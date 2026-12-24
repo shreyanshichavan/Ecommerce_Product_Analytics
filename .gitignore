@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+power_bi/Ecommerce_Product_Analytics.pbix
+power_bi/ee.pbix
